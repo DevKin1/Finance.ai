@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient(rgb(4, 36, 61), rgb(12, 12, 109));
+}
+html{
+    font-size: 20px;
+    font-family: Montserrat, sans-serif;
+    color: #fff;
+}
+.go-back-btn{
+    cursor: pointer;
+}
+.go-back-btn{
+    padding: 9px 15px;
+}
+.login-container{
+    width: 100%;
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-color: #f9f9f942;
+}
+input,
+.code-container input{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    outline: none;
+    font-family: Montserrat, sans-serif;
+    background: transparent;
+}
+label{
+    font-size: 80%;
+}
+.heading{
+    margin: 15px 0;
+}
+.names-super-container{
+    display: flex;
+    margin-top: 10px;
+    align-items: center;
+    justify-content: center;
+}
+.code-container{
+    width: 100%;
+    max-width: 300px;
+     display: flex;
+    align-items: center;
+}
+.first-name{
+    margin-right: 10px;
+}
+.google-btn{
+    cursor: pointer;
+    width: 100%;
+    max-width: 180px;
+    border-radius: 5px;
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    margin-right: 10px;
+    background: transparent;
+    font-size: 70%;
+    border: 2px solid steelblue;
+    font-family: Montserrat, sans-serif;
+    text-decoration: none;
+}
+.google-btn-anchor {
+    text-decoration: none;
+    color: #fff;
+}
+.alternative-login{
+    display: flex;
+}
+.google-icon{
+    width: 20px;
+    margin-right: 7px;
+}
+.facebook-icon{
+    width: 30px;
+    margin-right: 7px;
+}
+.facebook-btn{
+    width: 100%;
+    max-width: 165px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+     background: steelblue;
+    color: #fff;
+    border: 2px solid steelblue;
+    font-size: 70%;
+    font-family: Montserrat, sans-serif;
+    cursor: pointer;
+}
+.facebook-btn-anchor{
+    text-decoration: none;
+    color: #fff;
+}
+.code-container{
+    display: flex;
+    width: 100%;
+}
+select{
+    height: auto;
+    padding: 10px;
+    font-family: Montserrat, sans-serif;
+    border: 6px;
+    margin-right: 10px;
+    background-color: transparent;
+    color: #fff;
+}
+select option{
+    background-color: #081b29;
+    color: #fff;
+}
+.registering-container{
+    display: inline;
+}
+a{
+    color:#000;
+}
+.registering{
+    font-size: 70%;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+.create-account-btn{
+    width: 100%;
+    padding: 12px 0;
+    margin-bottom: 16px;
+    background: steelblue;
+    color: #fff;
+    border: none;
+    font-family: Montserrat, sans-serif;
+    font-size: 90%;
+}
+.login-prompt{
+    font-size: 80%;
+    text-align: center;
+}

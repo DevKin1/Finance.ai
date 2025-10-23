@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient(rgb(17, 58, 92), rgb(12, 12, 109));
+}
+html{
+    font-size: 20px;
+    font-family: Montserrat, sans-serif;
+    height: 100vh;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+
+}
+.ultimate-container{
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    flex-direction: column;
+    padding: 25px;
+    height: 300px;
+    position: relative;
+    background: rgba(255, 255, 255, 0.09);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+}
+.admin-container{
+    width: 100px;
+    height: 100px;
+    border: 1px solid rgb(197, 181, 181);
+    /* padding: 10px; */
+    background: rgb(33, 73, 105);
+    position: absolute;
+    top: -33px;
+    left: 150px;
+    border-radius: 100%;
+    object-fit: cover;
+    display: flex;
+    justify-content: center;
+}
+#user-image{
+    width: 60px;
+    height: 100px;
+    stroke: none;
+    fill: #fff;
+}
+.admin-container{
+    border: none;
+}
+.container{
+    padding: 20px 0;
+}
+#username-icon{
+    width: 25px;
+    height: 25px;
+    stroke: none;
+    fill: #fff;
+}
+.username-container{
+    display: flex;
+    align-items: center;
+    padding: 8px 6px;
+    background: #081b29;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.username-container input{
+    width: 100%;
+    outline: none;
+    margin-left: 9px;
+    border: none;
+    background: transparent;
+    color: #fff;
+    font-size: 90%;
+    font-family: Montserrat, sans-serif;
+}
+.password-container{
+    margin-top: 18px;
+    display: flex;
+    align-items: center;
+    padding: 8px 5px;
+    width: 100%;
+    fill: #fff;
+    background: #081b29;
+}
+.password-container input{
+    width: 100%;
+    outline: none;
+    margin-left: 9px;
+    border: none;
+    background: transparent;
+    color: #fff;
+    font-size: 90%;
+    font-family: Montserrat, sans-serif;
+}
+.login{
+    margin: 20px auto 0 auto;
+    padding: 10px 40px;
+    display: flex;
+    justify-content: center;
+}
